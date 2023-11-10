@@ -4,9 +4,9 @@ Importiert Daten aus einer externen Fachanwendung nach ENBREA.
 
 ```
 enbrea import 
-    {--config | -c} <Dateipfad>
-    {--provider |-p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
-    [{--log | -l} <Ordnerpfad>]
+    {--config|-c} <Dateipfad>
+    {--provider|-p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
+    [{--log|-l} <Ordnerpfad>]
     [--skip-enbrea]
     [--skip-provider]
 ```
