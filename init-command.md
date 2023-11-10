@@ -4,7 +4,7 @@ Generiert eine neue JSON-Konfigurationsdatei als Vorlage. Diese Konfigurationsda
 
 ```
 enbrea init 
-    {--config | -c} <Dateipfad>
+    {--config|-c} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
