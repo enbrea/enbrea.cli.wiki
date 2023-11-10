@@ -4,8 +4,8 @@ Erstellt ein Backup der ENBREA-Datenbank und stellt es als Datei zur Verfügung.
 
 ```
 enbrea backup-offline
-    {--config | -c} <Dateipfad>
-    {--out | -o} <Dateipfad>
+    {--config|-c} <Dateipfad>
+    {--out|-o} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
