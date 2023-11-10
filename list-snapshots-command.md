@@ -4,7 +4,7 @@ Listet alle verfügbaren Snapshots der ENBREA-Datenbank auf.
 
 ```
 enbrea list-snapshots
-    {--config | -c} <Dateipfad>
+    {--config|-c} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
