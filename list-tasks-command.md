@@ -11,7 +11,7 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `list-tasks` listet alle Aufgaben in der Windows-Aufgabenplanung auf, die zum Importieren von Daten aus einer externen Fachanwendung nach ENBREA und zum Exportieren von Daten aus ENBREA in eine externe Fachanwendung estellt wurden. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `list-tasks` listet alle Aufgaben in der Windows-Aufgabenplanung auf, die zum Importieren von Daten aus einer externen Fachanwendung nach ENBREA und zum Exportieren von Daten aus ENBREA in eine externe Fachanwendung erstellt wurden. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
 Weitere Aufgaben-Befehle wären:
 
