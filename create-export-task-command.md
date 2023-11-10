@@ -4,9 +4,9 @@ Erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten a
 
 ```
 enbrea create-import-task
-    {--config | -c} <Dateipfad>
-    {--provider |-p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
-    {--interval | -i} <Importintervall in Minuten>
+    {--config|-c} <Dateipfad>
+    {--provider|p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--interval|-i} <Importintervall in Minuten>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
