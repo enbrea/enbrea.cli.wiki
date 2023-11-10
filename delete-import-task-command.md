@@ -5,7 +5,7 @@ Löscht eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten na
 ```
 enbrea delete-import-task
     {--config | -c} <Dateipfad>
-    {--provider |-p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider | -p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
