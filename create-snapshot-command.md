@@ -4,7 +4,7 @@ Erzeugt einen Snapshot der ENBREA-Datenbank.
 
 ```
 enbrea create-snapshot
-    {--config | -c} <Dateipfad>
+    {--config|-c} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
