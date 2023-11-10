@@ -4,8 +4,8 @@ Löscht eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten au
 
 ```
 enbrea delete-export-task
-    {--config | -c} <Dateipfad>
-    {--provider |-p} {davinci | magellan}
+    {--config|-c} <Dateipfad>
+    {--provider|-p} {davinci | magellan}
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
