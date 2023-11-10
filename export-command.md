@@ -4,9 +4,9 @@ Exportiert Daten aus ENBREA in eine externe Fachanwendung.
 
 ```
 enbrea export 
-    {--config | -c} <Dateipfad>
-    {--provider |-p} {davinci | magellan}
-    [{--log | -l} <Ordnerpfad>]
+    {--config|-c} <Dateipfad>
+    {--provider|-p} {davinci | magellan}
+    [{--log|-l} <Ordnerpfad>]
     [--skip-enbrea]
     [--skip-provider]
 ```
