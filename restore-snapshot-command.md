@@ -4,8 +4,8 @@ Spielt einen Snapshot der ENBREA-Datenbank wieder ein.
 
 ```
 enbrea restore-snapshot
-    {--config | -c} <Dateipfad>
-    {--id | -id} <Snapshot-ID>
+    {--config|-c} <Dateipfad>
+    {--id|-id} <Snapshot-ID>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
