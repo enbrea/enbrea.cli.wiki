@@ -4,7 +4,7 @@ Listet alle erstellten Aufgaben in der Windows-Aufgabenplanung auf, die zum Impo
 
 ```
 enbrea list-tasks
-    {--config | -c} <Dateipfad>
+    {--config|-c} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
