@@ -4,7 +4,7 @@ Löscht alle Aufgaben in der Windows-Aufgabenplanung, die zum Importieren von Da
 
 ```
 enbrea delete-tasks
-    {--config | -c} <Dateipfad>
+    {--config|-c} <Dateipfad>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
