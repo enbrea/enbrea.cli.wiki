@@ -45,7 +45,7 @@ enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15
 
 + ``--config`` oder ``-c``
 	
-    Dateipfad zur JSON-Konfigurationsdatei.
+    Dateipfad zur JSON-Konfigurationsdatei. Syntax und Beschreibung finden sich im [JSON-Schema der Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 	
 + ``--provider`` oder ``-p``
 	

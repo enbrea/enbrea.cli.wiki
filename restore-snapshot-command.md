@@ -44,7 +44,7 @@ enbrea restore-snapshot -c c:\enbrea\config.json -id ef0ac248-5968-465a-ba33-6a6
 
 + ``--config`` oder ``-c``
 	
-    Dateipfad zur JSON-Konfigurationsdatei.
+    Dateipfad zur JSON-Konfigurationsdatei. Syntax und Beschreibung finden sich im [JSON-Schema der Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 
 + ``--id`` oder ``-id``
 	

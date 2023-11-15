@@ -54,15 +54,15 @@ ENBREA CLI stellt die folgenden Befehle bereit:
 
 + [[init|init-command]]
 
-   Legt eine neue Konfigurationsdatei für den Import nach ENBREA und dem Export von ENBREA an. Diese Konfigurationsdatei muss anschließend editiert werden, um individuelle Dateipfade, URLs, Authentifizierung etc. festzulegen.
+   Legt eine neue [JSON-Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json) für den Import nach ENBREA und dem Export von ENBREA an. Diese Konfigurationsdatei muss anschließend editiert werden, um individuelle Dateipfade, URLs, Authentifizierung etc. festzulegen.
 
 + [[import|import-command]]
 
-   Startet einen gewünschten Import nach ENBREA (z.B. von DAVINCI). Grundlage ist die zuvor erstellte und angepasste Konfigurationsdatei.
+   Startet einen gewünschten Import nach ENBREA (z.B. von DAVINCI). Grundlage ist die zuvor erstellte und angepasste [JSON-Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 
 + [[export|export-command]]
 
-   Startet einen gewünschten Export aus ENBREA (z.B. nach DAVINCI). Grundlage ist die zuvor erstellte und angepasste Konfigurationsdatei.
+   Startet einen gewünschten Export aus ENBREA (z.B. nach DAVINCI). Grundlage ist die zuvor erstellte und angepasste [JSON-Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 
 + [[create-snapshot|create-snapshot-command]]
 

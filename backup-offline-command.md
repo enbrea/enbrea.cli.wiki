@@ -40,7 +40,7 @@ enbrea backup-offline -c c:\enbrea\config.json -o c:\enbrea\meine-daten.backup
 
 + ``--config`` oder ``-c``
 	
-    Dateipfad zur JSON-Konfigurationsdatei.
+    Dateipfad zur JSON-Konfigurationsdatei. Syntax und Beschreibung finden sich im [JSON-Schema der Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 
 + ``--out`` oder ``-o``
 	

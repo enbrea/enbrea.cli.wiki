@@ -44,7 +44,7 @@ enbrea delete-export-task -c c:\enbrea\config.json -p davinci
 
 + ``--config`` oder ``-c``
 	
-    Dateipfad zur JSON-Konfigurationsdatei.
+    Dateipfad zur JSON-Konfigurationsdatei. Syntax und Beschreibung finden sich im [JSON-Schema der Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 	
 + ``--provider`` oder ``-p``
 	

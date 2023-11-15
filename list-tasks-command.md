@@ -43,4 +43,4 @@ enbrea list-tasks -c c:\enbrea\config.json
 
 + ``--config`` oder ``-c``
 	
-    Dateipfad zur JSON-Konfigurationsdatei.
+    Dateipfad zur JSON-Konfigurationsdatei. Syntax und Beschreibung finden sich im [JSON-Schema der Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
