@@ -9,6 +9,7 @@ enbrea import
     [{--log|-l} <Ordnerpfad>]
     [--skip-enbrea]
     [--skip-provider]
+    [--skip-snapshot]
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
