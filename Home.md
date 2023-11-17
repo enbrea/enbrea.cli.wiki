@@ -64,6 +64,10 @@ ENBREA CLI stellt die folgenden Befehle bereit:
 
    Startet einen gewünschten Export aus ENBREA (z.B. nach DAVINCI). Grundlage ist die zuvor erstellte und angepasste [JSON-Konfigurationsdatei](https://github.com/enbrea/enbrea.cli/blob/main/schema/config-schema.json).
 
++ [[list-schoolterms|list-schoolterms-command]]
+
+   Listet alle verfügbaren ENBREA-Zeiträume auf.
+
 + [[create-snapshot|create-snapshot-command]]
 
    Erstellt einen Snapshot der ENBREA-Datenbank und legt diesen ab. Ein Snapshot (zu Deutsch: Momentaufnahme) ist ein serverseitiges Backup, dass Sie bei Bedarf zu einem späteren Zeitpunkt wieder einspielen können.
