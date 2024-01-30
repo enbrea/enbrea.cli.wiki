@@ -23,7 +23,7 @@ ENBREA CLI kann auf einem beliebigen Windows-Computer installiert werden:
 
   [1]: https://github.com/enbrea/enbrea.cli/releases
 
-> **Hinweis**
+> **Hinweis:**
 > Die Installation von ENBREA CLI benötigt Administrationsrechte.
 
 ### Ein kurzer Test
