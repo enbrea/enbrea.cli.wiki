@@ -6,7 +6,7 @@ ENBREA CLI dient administrativen Zwecken und bietet folgende Funktionen:
 
 + Manueller oder automatisierter Import von Daten aus unterstützten Fachanwendungen nach ENBREA.
 + Manueller oder automatisierter Export von Daten aus ENBREA in unterstützte Fachanwendungen.
-+ Erstellen und wiedereinspielen von serverseitigen Datenbank-Snapshots
++ Erstellen und Wiedereinspielen von serverseitigen Datenbank-Snapshots
 + Erstellen und herunterladen von Datenbank-Backups
 
 ## ENBREA CLI unter Windows
@@ -17,20 +17,20 @@ ENBREA CLI kann auf einem beliebigen Windows-Computer installiert werden:
 
 1. Bitte die GitHub-Releases-Webseite für [ENBREA CLI][1] im Web-Browser öffnen.
 
-2. Das passende Installationpaket für die aktuellste Version herunterladen. In der Regel wird dies das MSI-Paket für Windows 64bit sein.
+2. Das passende Installationspaket für die aktuellste Version herunterladen. In der Regel wird dies das MSI-Paket für Windows 64bit sein.
 	
 3. Das MSI-Paket auf dem Computer starten und den Anweisungen folgen.	
 
   [1]: https://github.com/enbrea/enbrea.cli/releases
 
-> **Hinweis:**
+> [!IMPORTANT] 
 > Die Installation von ENBREA CLI benötigt Administrationsrechte.
 
 ### Ein kurzer Test
 
-ENBREA CLI wird über die Kommandozeile bedient. Dabei ist es Ihnen überlassen, ob Sie die klassische Windows-Eingabeauffordung oder PowerShell nutzen möchten.
+ENBREA CLI wird über die Kommandozeile bedient. Dabei ist es Ihnen überlassen, ob Sie die klassische Windows-Eingabeaufforderung oder PowerShell nutzen möchten.
 
-Ein Test mit Hilfe der Windows-Eingabeauffordung soll sicherstellen, dass die Installation erfolgreich war:
+Ein Test mit Hilfe der Windows-Eingabeaufforderung soll sicherstellen, dass die Installation erfolgreich war:
 
 1. Im Suchfeld der Windows-Taskleiste `Eingabeaufforderung` eintippen und die Windows-Eingabeaufforderung öffnen.
 
