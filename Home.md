@@ -85,17 +85,29 @@ ENBREA CLI stellt die folgenden Befehle bereit:
 
    Listet alle erstellten Snapshots der ENBREA-Datenbank auf.
 
-+ [[backup-offline|backup-offline-command]]
-
-   Erstellt ein PostgreSQL-Backup der ENBREA-Datenbank und lädt es herunter. Mit dieser Funktion bekommen Sie Offline-Zugriff auf Ihre ENBREA-Daten.
-
 + [[create-import-task|create-import-task-command]]
 
    Plant eine Aufgabe im Windows-Aufgabenplaner zum automatisierten Import nach ENBREA.
 
++ [[enable-import-task|enable-import-task-command]]
+
+   Aktiviert die Aufgabe im Windows-Aufgabenplaner zum automatisierten Import nach ENBREA.
+
++ [[disable-import-task|disable-import-task-command]]
+
+   Deaktiviert die Aufgabe im Windows-Aufgabenplaner zum automatisierten Import nach ENBREA.
+
 + [[create-export-task|create-export-task-command]]
 
    Plant eine Aufgabe im Windows-Aufgabenplaner zum automatisierten Export aus ENBREA.
+
++ [[enable-export-task|enable-export-task-command]]
+
+   Aktiviert die Aufgabe im Windows-Aufgabenplaner zum automatisierten Export aus ENBREA.
+
++ [[disable-export-task|disable-export-task-command]]
+
+   Deaktiviert die Aufgabe im Windows-Aufgabenplaner zum automatisierten Export aus ENBREA.
 
 + [[delete-import-task|delete-import-task-command]]
 
@@ -112,3 +124,7 @@ ENBREA CLI stellt die folgenden Befehle bereit:
 + [[list-tasks|list-tasks-command]]
 
    Listet alle erstellten Import- und Export-Aufgaben im Windows-Aufgabenplaner auf.
+
++ [[backup-offline|backup-offline-command]]
+
+   Erstellt ein PostgreSQL-Backup der ENBREA-Datenbank und lädt es herunter. Mit dieser Funktion bekommen Sie Offline-Zugriff auf Ihre ENBREA-Daten.

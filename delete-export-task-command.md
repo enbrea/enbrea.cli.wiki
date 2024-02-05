@@ -12,19 +12,20 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 ### Beschreibung
 
 Der Befehl `delete-export-task` löscht eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus ENBREA in eine externe Fachanwendung.
+
 Weitere Aufgaben-Befehle wären:
 
-+ [[create-import-task|create-import-task-command]]: Importieren von Daten nach ENBREA automatisieren.
 + [[create-export-task|create-export-task-command]]: Exportieren von Daten aus ENBREA automatisieren.
-+ [[delete-import-task|delete-import-task-command]]: Löscht eine Aufgabe zum Importieren von Daten nach ENBREA.
-+ [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
++ [[enable-export-task|enable-export-task-command]]: Das Exportieren von Daten aus ENBREA aktivieren.
++ [[disable-export-task|disable-export-task-command]]: Das Exportieren von Daten aus ENBREA deaktivieren.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
++ [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 
 ### Beispiele
 
 #### Beispiel 1
 
-Löscht eine Aufgabe in der Windows-Aufgabenplanung, welche Daten von ENBREA nach DAVINCI exportieren. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
+Löscht eine Aufgabe in der Windows-Aufgabenplanung, welche Daten von ENBREA nach DAVINCI exportiert. 
 
 ```
 enbrea delete-export-task --provider davinci

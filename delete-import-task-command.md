@@ -16,10 +16,10 @@ Der Befehl `delete-import-task` löscht eine Aufgabe in der Windows-Aufgabenplan
 Weitere Aufgaben-Befehle wären:
 
 + [[create-import-task|create-import-task-command]]: Importieren von Daten nach ENBREA automatisieren.
-+ [[create-export-task|create-export-task-command]]: Exportieren von Daten aus ENBREA automatisieren.
-+ [[delete-export-task|delete-export-task-command]]: Löscht eine Aufgabe zum Exportieren von Daten aus ENBREA.
-+ [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
++ [[enable-import-task|enable-import-task-command]]: Das Importieren von Daten nach ENBREA aktivieren.
++ [[disable-import-task|disable-import-task-command]]: Das Importieren von Daten nach ENBREA deaktivieren.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
++ [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 
 ### Beispiele
 
