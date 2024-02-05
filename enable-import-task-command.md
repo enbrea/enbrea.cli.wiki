@@ -18,6 +18,7 @@ Weitere Aufgaben-Befehle wären:
 + [[create-import-task|create-import-task-command]]: Importieren von Daten nach ENBREA automatisieren.
 + [[disable-import-task|disable-import-task-command]]: Das Importieren von Daten nach ENBREA deaktivieren.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
++ [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 
 ### Beispiele
 
