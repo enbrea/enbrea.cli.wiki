@@ -1,19 +1,19 @@
-## Der Befehl `create-import-task`
+## Der Befehl `create-export-task`
 
-Erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten aus einer externen Fachanwendung nach Enbrea.
+Erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea in eine externe Fachanwendung.
 
 ```
-enbrea create-import-task
+enbrea create-export-task
     {--config|-c} <Dateipfad>
-    {--provider|p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
-    {--interval|-i} <Importintervall in Minuten>
+    {--provider|p} {davinci | magellan}
+    {--interval|-i} <Exportintervall in Minuten>
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `create-snapshot` erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten aus einer externen Fachanwendung nach Enbrea. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `create-export-task` erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea in eine externe Fachanwendung. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
 Weitere Aufgaben-Befehle wären:
 
@@ -27,10 +27,10 @@ Weitere Aufgaben-Befehle wären:
 
 #### Beispiel 1
 
-Erstellt eine Aufgabe in der Windows-Aufgabenplanung, welche alle 15 Minuten DAVINCI-Daten ins ECF-Format exportiert und anschließend diese Dateien nach Enbrea importiert. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
+Erstellt eine Aufgabe in der Windows-Aufgabenplanung, welche alle 15 Minuten Enbrea-Daten ins ECF-Format exportiert und anschließend diese Dateien nach DAVINCI importiert. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
 
 ```
-enbrea create-import-task --config c:\enbrea\config.json --provider davinci --interval 15
+enbrea create-export-task --config c:\enbrea\config.json --provider davinci --interval 15
 ```
 
 #### Beispiel 2
@@ -38,7 +38,7 @@ enbrea create-import-task --config c:\enbrea\config.json --provider davinci --in
 Die Kurzform von Beispiel 1.
 
 ```
-enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15
+enbrea create-export-task -c c:\enbrea\config.json -p davinci -i 15
 ```
 	
 ### Parameter
@@ -53,13 +53,7 @@ enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15
 	
 	+ `davinci`
 	+ `magellan`
-	+ `untis`
-	+ `edoosys`
-	+ `schildnrw`
-	+ `bbsplanung`
-	+ `danis`
-	+ `excel`
 
 + ``--interval`` oder ``-i``
 	
-    Das Importintervall in Minuten.
+    Das Exportintervall in Minuten.
