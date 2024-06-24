@@ -1,6 +1,6 @@
 ## Der Befehl `init`
 
-Generiert eine neue JSON-Konfigurationsdatei als Vorlage. Diese Konfigurationsdatei ist Voraussetzung für alle weiteren Befehle von ENBREA CLI.
+Generiert eine neue JSON-Konfigurationsdatei als Vorlage. Diese Konfigurationsdatei ist Voraussetzung für alle weiteren Befehle von Enbrea Cli.
 
 ```
 enbrea init 

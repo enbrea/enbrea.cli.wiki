@@ -1,6 +1,6 @@
 ## Der Befehl `export`
 
-Exportiert Daten aus ENBREA in eine externe Fachanwendung.
+Exportiert Daten aus Enbrea in eine externe Fachanwendung.
 
 ```
 enbrea export 
@@ -15,7 +15,7 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `export` orchestriert den Export aus ENBREA ins ECF-Format und das anschließende Einspielen der ECF-Dateien in eine Fachanwendung. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `export` orchestriert den Export aus Enbrea ins ECF-Format und das anschließende Einspielen der ECF-Dateien in eine Fachanwendung. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
 Die folgenden Fachanwendungen werden unterstützt:
 
@@ -26,7 +26,7 @@ Die folgenden Fachanwendungen werden unterstützt:
 
 #### Beispiel 1
 
-Exportiert ENBREA-Daten ins ECF-Format und importiert diese Dateien anschließend nach DAVINCI. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
+Exportiert Enbrea-Daten ins ECF-Format und importiert diese Dateien anschließend nach DAVINCI. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
 
 ```
 enbrea export --config c:\enbrea\config.json --provider davinci 
@@ -34,7 +34,7 @@ enbrea export --config c:\enbrea\config.json --provider davinci
 
 #### Beispiel 2
 
-Exportiert ENBREA-Daten ins ECF-Format, importiert diese Dateien aber *NICHT* nach MAGELLAN. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
+Exportiert Enbrea-Daten ins ECF-Format, importiert diese Dateien aber *NICHT* nach MAGELLAN. Alle benötigten Konfigurationsdaten befinden sich in der Datei `config.json`.
 
 ```
 enbrea export --config c:\enbrea\config.json --provider magellan --skip-provider 
@@ -67,8 +67,8 @@ enbrea export -c c:\enbrea\config.json -p davinci
 
 + ``--skip-enbrea``
 	
-    Ist dieser Schalter gesetzt, erzeugt ENBREA CLI keine neuen ECF-Dateien aus ENBREA, sondern geht beim Import in die Fachanwendung aus, dass diese schon vorliegen. Dieser Schalter ist vor allem für Testzwecke gedacht.
+    Ist dieser Schalter gesetzt, erzeugt Enbrea Cli keine neuen ECF-Dateien aus Enbrea, sondern geht beim Import in die Fachanwendung aus, dass diese schon vorliegen. Dieser Schalter ist vor allem für Testzwecke gedacht.
 
 + ``--skip-provider``
 	
-    Ist dieser Schalter gesetzt, bricht ENBREA CLI nach dem Erzeugen der ECF-Dateien ab. Sehr praktisch, wenn man nur die ECF-Dateien haben möchte, aber keinen Import in die Fachanwendung durchführen will. Dieser Schalter ist vor allem für Testzwecke gedacht.
+    Ist dieser Schalter gesetzt, bricht Enbrea Cli nach dem Erzeugen der ECF-Dateien ab. Sehr praktisch, wenn man nur die ECF-Dateien haben möchte, aber keinen Import in die Fachanwendung durchführen will. Dieser Schalter ist vor allem für Testzwecke gedacht.

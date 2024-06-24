@@ -1,6 +1,6 @@
 ## Der Befehl `list-schoolterms`
 
-Listet alle verfügbaren ENBREA-Zeiträume auf.
+Listet alle verfügbaren Enbrea-Zeiträume auf.
 
 ```
 enbrea list-schoolterms
@@ -11,13 +11,13 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `list-schoolterms` listet alle verfügbaren ENBREA-Zeiträume mit Kürzel, Von-Datum und Bis-Datum auf. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `list-schoolterms` listet alle verfügbaren Enbrea-Zeiträume mit Kürzel, Von-Datum und Bis-Datum auf. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
 ### Beispiele
 
 #### Beispiel 1
 
-Listet alle verfügbaren ENBREA-Zeiträume auf.
+Listet alle verfügbaren Enbrea-Zeiträume auf.
 
 ```
 enbrea list-schoolterms --config c:\enbrea\config.json 

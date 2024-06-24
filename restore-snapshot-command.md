@@ -1,6 +1,6 @@
 ## Der Befehl `restore-snapshot`
 
-Spielt einen Snapshot der ENBREA-Datenbank wieder ein.
+Spielt einen Snapshot der Enbrea-Datenbank wieder ein.
 
 ```
 enbrea restore-snapshot
@@ -12,21 +12,21 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `restore-snapshot` spielt einen zuvor erzeugten Snapshot der ENBREA-Datenbank wieder ein, setzt die ENBREA-Datenbank also zurück auf die Daten des Snaposhots.  Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `restore-snapshot` spielt einen zuvor erzeugten Snapshot der Enbrea-Datenbank wieder ein, setzt die Enbrea-Datenbank also zurück auf die Daten des Snaposhots.  Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
-Snapshots werden automatisch beim Import von Daten nach ENBREA angelegt, können aber auch manuell erzeugt werden.
+Snapshots werden automatisch beim Import von Daten nach Enbrea angelegt, können aber auch manuell erzeugt werden.
 
 Weitere Snapshot-Befehle wären:
 
-+ [[create-snapshot|create-snapshot-command]]: Einen Snapshot der ENBREA-Datenbank erzeugen.
-+ [[delete-snapshot|delete-snapshot-command]]: Einen Snapshot der ENBREA-Datenbank löschen.
-+ [[list-snapshots|list-snapshots-command]]: Alle erstellten Snapshots der ENBREA-Datenbank auflisten.
++ [[create-snapshot|create-snapshot-command]]: Einen Snapshot der Enbrea-Datenbank erzeugen.
++ [[delete-snapshot|delete-snapshot-command]]: Einen Snapshot der Enbrea-Datenbank löschen.
++ [[list-snapshots|list-snapshots-command]]: Alle erstellten Snapshots der Enbrea-Datenbank auflisten.
 
 ### Beispiele
 
 #### Beispiel 1
 
-Spielt einen Snapshot der ENBREA-Datenbank mit der ID `ef0ac248-5968-465a-ba33-6a649ee747da` wieder ein.
+Spielt einen Snapshot der Enbrea-Datenbank mit der ID `ef0ac248-5968-465a-ba33-6a649ee747da` wieder ein.
 
 ```
 enbrea restore-snapshot --config c:\enbrea\config.json --id ef0ac248-5968-465a-ba33-6a649ee747da

@@ -1,6 +1,6 @@
 ## Der Befehl `create-snapshot`
 
-Erzeugt einen Snapshot der ENBREA-Datenbank.
+Erzeugt einen Snapshot der Enbrea-Datenbank.
 
 ```
 enbrea create-snapshot
@@ -11,19 +11,19 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `create-snapshot` erzeugt ein Snapshot der ENBREA-Datenbank und gibt die ID des Snapshots zurück. Ein Snapshot ist ein Datenbank-Backup, das serverseitig gespeichert wird und bei Bedarf wieder eingespielt werden kann. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
+Der Befehl `create-snapshot` erzeugt ein Snapshot der Enbrea-Datenbank und gibt die ID des Snapshots zurück. Ein Snapshot ist ein Datenbank-Backup, das serverseitig gespeichert wird und bei Bedarf wieder eingespielt werden kann. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
 Weitere Snapshot-Befehle wären:
 
-+ [[restore-snapshot|restore-snapshot-command]]: Einen Snapshot der ENBREA-Datenbank wieder einspielen.
-+ [[delete-snapshot|delete-snapshot-command]]: Einen Snapshot der ENBREA-Datenbank löschen.
-+ [[list-snapshots|list-snapshots-command]]: Alle erstellten Snapshots der ENBREA-Datenbank auflisten.
++ [[restore-snapshot|restore-snapshot-command]]: Einen Snapshot der Enbrea-Datenbank wieder einspielen.
++ [[delete-snapshot|delete-snapshot-command]]: Einen Snapshot der Enbrea-Datenbank löschen.
++ [[list-snapshots|list-snapshots-command]]: Alle erstellten Snapshots der Enbrea-Datenbank auflisten.
 
 ### Beispiele
 
 #### Beispiel 1
 
-Erzeugt einen Snapshot der ENBREA-Datenbank und gibt die ID des Snapshots zurück.
+Erzeugt einen Snapshot der Enbrea-Datenbank und gibt die ID des Snapshots zurück.
 
 ```
 enbrea create-snapshot --config c:\enbrea\config.json

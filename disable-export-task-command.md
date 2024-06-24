@@ -1,22 +1,22 @@
 ## Der Befehl `disable-export-task`
 
-Deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus ENBREA.
+Deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea.
 
 ```
 enbrea disable-export-task
-    {--provider|-p} {bbsplanung | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider|-p} {davinci | magellan}
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `disable-export-task` deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus ENBREA in eine externe Fachanwendung.
+Der Befehl `disable-export-task` deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea in eine externe Fachanwendung.
 
 Weitere Aufgaben-Befehle wären:
 
-+ [[create-export-task|create-export-task-command]]: Exportieren von Daten aus ENBREA automatisieren.
-+ [[enable-export-task|enable-export-task-command]]: Das Exportieren von Daten aus ENBREA aktivieren.
++ [[create-export-task|create-export-task-command]]: Exportieren von Daten aus Enbrea automatisieren.
++ [[enable-export-task|enable-export-task-command]]: Das Exportieren von Daten aus Enbrea aktivieren.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
 + [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 
@@ -24,7 +24,7 @@ Weitere Aufgaben-Befehle wären:
 
 #### Beispiel 1
 
-Deaktiviert die Aufgabe in der Windows-Aufgabenplanung, welche Daten aus ENBREA nach DAVINCI exportiert. 
+Deaktiviert die Aufgabe in der Windows-Aufgabenplanung, welche Daten aus Enbrea nach DAVINCI exportiert. 
 
 ```
 enbrea disable-export-task --provider davinci

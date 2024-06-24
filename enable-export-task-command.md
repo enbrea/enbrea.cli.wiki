@@ -1,6 +1,6 @@
 ## Der Befehl `enable-export-task`
 
-Aktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus ENBREA.
+Aktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea.
 
 ```
 enbrea enable-export-task
@@ -11,12 +11,12 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 ### Beschreibung
 
-Der Befehl `enable-export-task` aktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus ENBREA in eine externe Fachanwendung.
+Der Befehl `enable-export-task` aktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea in eine externe Fachanwendung.
 
 Weitere Aufgaben-Befehle wären:
 
-+ [[create-export-task|create-export-task-command]]: Exportieren von Daten aus ENBREA automatisieren.
-+ [[disable-export-task|disable-export-task-command]]: Das Exportieren von Daten aus ENBREA deaktivieren.
++ [[create-export-task|create-export-task-command]]: Exportieren von Daten aus Enbrea automatisieren.
++ [[disable-export-task|disable-export-task-command]]: Das Exportieren von Daten aus Enbrea deaktivieren.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
 + [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 
@@ -24,7 +24,7 @@ Weitere Aufgaben-Befehle wären:
 
 #### Beispiel 1
 
-Aktiviert die Aufgabe in der Windows-Aufgabenplanung, welche Daten aus ENBREA nach DAVINCI exportiert. 
+Aktiviert die Aufgabe in der Windows-Aufgabenplanung, welche Daten aus Enbrea nach DAVINCI exportiert. 
 
 ```
 enbrea enable-export-task --provider davinci
