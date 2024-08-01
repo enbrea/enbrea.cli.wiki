@@ -1,21 +1,21 @@
-## Was ist Enbrea Cli?
+## Was ist Enbrea CLI?
 
-Das Enbrea Client Interface (kurz: Enbrea Cli) ist eine plattformunabhängige Konsolenanwendung. Sie erlaubt es, mit einer Enbrea-Instanz von einer lokalen Kommandozeile aus zu kommunizieren.
+Das Enbrea CLIent Interface (kurz: Enbrea CLI) ist eine plattformunabhängige Konsolenanwendung. Sie erlaubt es, mit einer Enbrea-Instanz von einer lokalen Kommandozeile aus zu kommunizieren.
 
-Enbrea Cli dient administrativen Zwecken und bietet folgende Funktionen:
+Enbrea CLI dient administrativen Zwecken und bietet folgende Funktionen:
 
 + Manueller oder automatisierter Import von Daten aus unterstützten Fachanwendungen nach Enbrea.
 + Manueller oder automatisierter Export von Daten aus Enbrea in unterstützte Fachanwendungen.
 + Erstellen und Wiedereinspielen von serverseitigen Datenbank-Snapshots
 + Erstellen und herunterladen von Datenbank-Backups
 
-## Enbrea Cli unter Windows
+## Enbrea CLI unter Windows
 
 ### Installation
 
-Enbrea Cli kann auf einem beliebigen Windows-Computer installiert werden:
+Enbrea CLI kann auf einem beliebigen Windows-Computer installiert werden:
 
-1. Bitte die GitHub-Releases-Webseite für [Enbrea Cli][1] im Web-Browser öffnen.
+1. Bitte die GitHub-Releases-Webseite für [Enbrea CLI][1] im Web-Browser öffnen.
 
 2. Das passende Installationspaket für die aktuellste Version herunterladen. In der Regel wird dies das MSI-Paket für Windows 64bit sein.
 	
@@ -24,11 +24,11 @@ Enbrea Cli kann auf einem beliebigen Windows-Computer installiert werden:
   [1]: https://github.com/enbrea/enbrea.cli/releases
 
 > [!IMPORTANT] 
-> Die Installation von Enbrea Cli benötigt Administrationsrechte.
+> Die Installation von Enbrea CLI benötigt Administrationsrechte.
 
 ### Ein kurzer Test
 
-Enbrea Cli wird über die Kommandozeile bedient. Dabei ist es Ihnen überlassen, ob Sie die klassische Windows-Eingabeaufforderung oder PowerShell nutzen möchten.
+Enbrea CLI wird über die Kommandozeile bedient. Dabei ist es Ihnen überlassen, ob Sie die klassische Windows-Eingabeaufforderung oder PowerShell nutzen möchten.
 
 Ein Test mit Hilfe der Windows-Eingabeaufforderung soll sicherstellen, dass die Installation erfolgreich war:
 
@@ -42,16 +42,16 @@ Ein Test mit Hilfe der Windows-Eingabeaufforderung soll sicherstellen, dass die 
 	enbrea -?
 	```
 
-Es sollte eine Ausgabe erscheinen, welche die unterstützten Befehle von Enbrea Cli kurz und knapp beschreibt.
+Es sollte eine Ausgabe erscheinen, welche die unterstützten Befehle von Enbrea CLI kurz und knapp beschreibt.
 
-[![Ausgabe des Hilfe-Befehls von Enbrea Cli in der Windows-Eingabeaufforderung][3]][3]
+[![Ausgabe des Hilfe-Befehls von Enbrea CLI in der Windows-Eingabeaufforderung][3]][3]
 
   [2]: images/windows-prompt.png "Windows-Eingabeaufforderung starten"
-  [3]: images/windows-prompt-help-cmd.png "Ausgabe des Hilfe-Befehls von Enbrea Cli in der Windows-Eingabeaufforderung"
+  [3]: images/windows-prompt-help-cmd.png "Ausgabe des Hilfe-Befehls von Enbrea CLI in der Windows-Eingabeaufforderung"
 
-## Enbrea Cli-Befehle
+## Enbrea CLI-Befehle
 
-Enbrea Cli stellt die folgenden Befehle bereit:
+Enbrea CLI stellt die folgenden Befehle bereit:
 
 + [[init|init-command]]
 
