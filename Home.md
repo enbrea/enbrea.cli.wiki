@@ -1,6 +1,6 @@
 ## Was ist Enbrea CLI?
 
-Das Enbrea CLIent Interface (kurz: Enbrea CLI) ist eine plattformunabhängige Konsolenanwendung. Sie erlaubt es, mit einer Enbrea-Instanz von einer lokalen Kommandozeile aus zu kommunizieren.
+Das Enbrea Client Interface (kurz: Enbrea CLI) ist eine plattformunabhängige Konsolenanwendung. Sie erlaubt es, mit einer Enbrea-Instanz von einer lokalen Kommandozeile aus zu kommunizieren.
 
 Enbrea CLI dient administrativen Zwecken und bietet folgende Funktionen:
 
