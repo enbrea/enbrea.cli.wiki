@@ -15,11 +15,15 @@ Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
 
 Der Befehl `create-export-task` erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten aus Enbrea in eine externe Fachanwendung. Die notwendige Konfiguration befindet sich in einer JSON-Datei. Mit Hilfe des Befehls [[init|init-command]] kannst Du Dir eine solche Konfigurationsdatei erstellen lassen. 
 
+> [!IMPORTANT] 
+> Enbrea CLI erstellt diese Aufgabe stets als **deaktiviert**, um zu verhindern, dass der automatisierte Export unkontrolliert startet. Um die Aufgabe zu aktivieren, muss daher in einem zweiten Schritt der Befehl [[enable-export-task|enable-export-task-command]] aufgerufen werden.
+
 Weitere Aufgaben-Befehle wären:
 
++ [[enable-export-task|enable-export-task-command]]: Aktiviert eine Aufgabe zum Exportieren von Daten aus Enbrea.
++ [[delete-export-task|delete-export-task-command]]: Löscht eine Aufgabe zum Exportieren von Daten aus Enbrea.
 + [[create-import-task|create-import-task-command]]: Importieren von Daten nach Enbrea automatisieren.
 + [[delete-import-task|delete-import-task-command]]: Löscht eine Aufgabe zum Importieren von Daten nach Enbrea.
-+ [[delete-export-task|delete-export-task-command]]: Löscht eine Aufgabe zum Exportieren von Daten aus Enbrea.
 + [[delete-tasks|delete-tasks-command]]: Löscht alle Aufgaben in der Windows-Aufgabenplanung.
 + [[list-tasks|list-tasks-command]]: Listet alle Aufgaben in der Windows-Aufgabenplanung auf.
 
