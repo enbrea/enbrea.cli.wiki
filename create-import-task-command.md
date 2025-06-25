@@ -7,6 +7,7 @@ enbrea create-import-task
     {--config|-c} <Dateipfad>
     {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
     {--interval|-i} <Importintervall in Minuten>
+    [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
@@ -44,6 +45,14 @@ Die Kurzform von Beispiel 1.
 ```
 enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15
 ```
+
+#### Beispiel 3
+
+Die Kurzform von Beispiel 2 mit zusätzlichem Namenssuffix.
+
+```
+enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15 -s test
+```
 	
 ### Parameter
 
@@ -67,3 +76,7 @@ enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15
 + ``--interval`` oder ``-i``
 	
     Das Importintervall in Minuten.
+
++ ``--suffix`` oder ``-s``
+	
+    Ein optionaler Namenssuffix für die Aufgabe

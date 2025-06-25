@@ -5,6 +5,7 @@ Löscht eine Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten au
 ```
 enbrea delete-export-task
     {--provider|-p} {davinci | magellan}
+    [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
@@ -39,6 +40,14 @@ Die Kurzform von Beispiel 1.
 enbrea delete-export-task -p davinci
 ```
 	
+#### Beispiel 3
+
+Die Kurzform von Beispiel 2 mit zusätzlichem Namenssuffix.
+
+```
+enbrea delete-export-task -p davinci -s test
+```
+
 ### Parameter
 
 + ``--provider`` oder ``-p``
@@ -47,3 +56,7 @@ enbrea delete-export-task -p davinci
 	
 	+ `davinci`
 	+ `magellan`
+
++ ``--suffix`` oder ``-s``
+	
+    Ein optionaler Namenssuffix für die Aufgabe

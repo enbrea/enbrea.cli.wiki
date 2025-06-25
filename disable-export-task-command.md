@@ -5,6 +5,7 @@ Deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Exportieren von Daten
 ```
 enbrea disable-export-task
     {--provider|-p} {davinci | magellan}
+    [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
@@ -37,6 +38,14 @@ Die Kurzform von Beispiel 1.
 ```
 enbrea disable-export-task -p davinci
 ```
+
+#### Beispiel 3
+
+Die Kurzform von Beispiel 2 mit zusätzlichem Namenssuffix.
+
+```
+enbrea disable-export-task -p davinci -s test
+```
 	
 ### Parameter
 
@@ -46,3 +55,7 @@ enbrea disable-export-task -p davinci
 	
 	+ `davinci`
 	+ `magellan`
+
++ ``--suffix`` oder ``-s``
+	
+    Ein optionaler Namenssuffix für die Aufgabe

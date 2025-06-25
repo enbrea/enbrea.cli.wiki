@@ -5,6 +5,7 @@ Deaktiviert die Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten
 ```
 enbrea disable-import-task
     {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
+    [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
 Erläuterungen zum Befehlssyntax [[findest Du hier|command-syntax]].
@@ -37,6 +38,14 @@ Die Kurzform von Beispiel 1.
 ```
 enbrea disable-import-task -p davinci
 ```
+
+#### Beispiel 3
+
+Die Kurzform von Beispiel 2 mit zusätzlichem Namenssuffix.
+
+```
+enbrea disable-import-task -p davinci -s test
+```
 	
 ### Parameter
 
@@ -52,3 +61,7 @@ enbrea disable-import-task -p davinci
 	+ `bbsplanung`
 	+ `danis`
 	+ `excel`
+
++ ``--suffix`` oder ``-s``
+	
+    Ein optionaler Namenssuffix für die Aufgabe
