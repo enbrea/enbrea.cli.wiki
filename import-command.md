@@ -5,7 +5,7 @@ Importiert Daten aus einer externen Fachanwendung nach Enbrea.
 ```
 enbrea import 
     {--config|-c} <Dateipfad>
-    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | saxsvs | schildnrw | untis}
     {--behaviour|-b} {full | simplediff | diff}
     [--skip-enbrea]
     [--skip-provider]
@@ -28,6 +28,7 @@ Die folgenden Fachanwendungen werden unterstützt:
 + Schild-NRW
 + BBS-Planung
 + DaNiS
++ SaxSVS
 + Einfache Exceltabellen (XLSX oder CSV)
 
 ### Beispiele
@@ -89,6 +90,7 @@ enbrea import -c c:\enbrea\config.json -p davinci -b smartfull
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `danis`
+	+ `saxsvs`
 	+ `excel`
 
 + ``--behaviour`` oder ``-b``

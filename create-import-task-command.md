@@ -5,7 +5,7 @@ Erstellt eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten n
 ```
 enbrea create-import-task
     {--config|-c} <Dateipfad>
-    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | saxsvs | schildnrw | untis}
     {--interval|-i} <Importintervall in Minuten>
     [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
@@ -71,6 +71,7 @@ enbrea create-import-task -c c:\enbrea\config.json -p davinci -i 15 -s test
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `danis`
+	+ `saxsvs`
 	+ `excel`
 
 + ``--interval`` oder ``-i``

@@ -4,7 +4,7 @@ Aktiviert die Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten n
 
 ```
 enbrea enable-import-task
-    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | saxsvs | schildnrw | untis}
     [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
@@ -60,6 +60,7 @@ enbrea enable-import-task -p davinci -s test
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `danis`
+	+ `saxsvs`
 	+ `excel`
 
 + ``--suffix`` oder ``-s``

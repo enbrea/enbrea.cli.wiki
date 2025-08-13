@@ -4,7 +4,7 @@ Löscht eine Aufgabe in der Windows-Aufgabenplanung zum Importieren von Daten na
 
 ```
 enbrea delete-import-task
-    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | schildnrw | untis}
+    {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | saxsvs | schildnrw | untis}
     [{--suffix|-s} <Optionaler Namenssuffix>]
 ```
 
@@ -61,6 +61,7 @@ enbrea delete-import-task -p davinci -s test
 	+ `schildnrw`
 	+ `bbsplanung`
 	+ `danis`
+	+ `saxsvs`
 	+ `excel`
 
 + ``--suffix`` oder ``-s``
