@@ -6,7 +6,7 @@ Importiert Daten aus einer externen Fachanwendung nach Enbrea.
 enbrea import 
     {--config|-c} <Dateipfad>
     {--provider|-p} {bbsplanung | danis | davinci | edoosys | excel | magellan | saxsvs | schildnrw | untis}
-    {--behaviour|-b} {full | simplediff | diff}
+    {--behaviour|-b} {diff | full | smartfull}
     [--skip-enbrea]
     [--skip-provider]
     [--skip-snapshot]
