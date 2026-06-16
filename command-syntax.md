@@ -34,23 +34,6 @@ Folgender Syntax:
 
 ```
 enbrea export 
-    [{--config | -c} <Dateipfad>]
-```
-
-Der Parameter nach dem Export-Befehl kann entweder `--config` oder `-c` lauten. Es kann aber auch komplett weggeleassen werden. Die folgenden Aufrufe sind gültig:
-
-```
-enbrea export --config c:\MeinOrdner\MeineDatei
-enbrea export -c c:\MeinOrdner\MeineDatei
-enbrea export
-```
-
-### Beispiel 3
-
-Folgender Syntax:
-
-```
-enbrea export 
     --provider {davinci | magellan}
 ```
 
